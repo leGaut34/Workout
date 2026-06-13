@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>Chest Workout Tracker</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🏋️ Chest Workout</h1>
+    <p>Hypertrophy · 75–90 min</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>📅 Session</h2>
+      <label for="sessionDate">Date</label>
+      <input id="sessionDate" type="date" />
+      <button id="saveBtn">Sauvegarder la session</button>
+      <button id="clearBtn" class="secondary">Effacer les champs</button>
+    </section>
+
+    <section class="card">
+      <h2>🔥 Warm-up</h2>
+      <ul>
+        <li>5 min rower ou bike</li>
+        <li>Band pull-aparts × 15</li>
+        <li>Shoulder circles × 20</li>
+        <li>Push-ups × 15</li>
+      </ul>
+    </section>
+
+    <section id="workout"></section>
+
+    <section class="card">
+      <h2>📈 Progression</h2>
+      <p class="hint">Compare la meilleure charge enregistrée pour chaque exercice avec la session précédente.</p>
+      <div id="progress"></div>
+    </section>
+
+    <section class="card">
+      <h2>🕘 Historique</h2>
+      <div id="history"></div>
+      <button id="deleteAllBtn" class="danger">Supprimer tout l’historique</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
